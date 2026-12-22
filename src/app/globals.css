@@ -1,0 +1,67 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-ivory: #fbf8f3;
+  --color-sand: #f4eee4;
+  --color-sand-deep: #e7ddce;
+  --color-ink: #171412;
+  --color-ink-soft: #3a342e;
+  --color-muted: #665d54;
+  --color-terracotta: #b8512a;
+  --color-terracotta-dark: #973f1e;
+  --color-peacock: #164e54;
+  --color-peacock-dark: #0f393d;
+  --color-brass: #c49a4f;
+  --color-line: #e4dbd0;
+
+  --font-serif: var(--font-cormorant-garamond), "Georgia", serif;
+  --font-sans: var(--font-plus-jakarta-sans), "Inter", system-ui, sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: var(--color-ivory);
+    color: var(--color-ink);
+  }
+
+  body {
+    font-family: var(--font-sans);
+    background-color: var(--color-ivory);
+    color: var(--color-ink);
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-serif);
+    letter-spacing: -0.015em;
+  }
+
+  ::selection {
+    background-color: rgba(184, 81, 42, 0.18);
+    color: #171412;
+  }
+}
+
+/* Subtle luxury architectural grain pattern for dark hero / feature surfaces */
+.editorial-grain {
+  background-image: radial-gradient(rgba(255, 255, 255, 0.045) 1px, transparent 0);
+  background-size: 24px 24px;
+}
+
+/* Soft horizontal scrollbar hide for chip rows on mobile */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Accessible focus ring */
+:focus-visible {
+  outline: 2px solid #b8512a;
+  outline-offset: 2px;
+}

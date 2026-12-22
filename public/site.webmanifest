@@ -1,0 +1,21 @@
+{
+  "name": "Safar Veda",
+  "short_name": "Safar Veda",
+  "icons": [
+    {
+      "src": "/safar-veda-icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/safar-veda-icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "theme_color": "#FBF8F3",
+  "background_color": "#FBF8F3",
+  "display": "standalone"
+}
